@@ -1,0 +1,28 @@
+{
+  "gates": {
+    "min_health": 50,
+    "block_open_high_priority_tickets": true,
+    "block_negative_csm_sentiment": true,
+    "renewal_hold_days": null
+  },
+  "points": {
+    "health_max": 40,
+    "webinar_each": 5,
+    "webinar_cap": 15,
+    "event_each": 5,
+    "event_cap": 10,
+    "community_post_each": 1,
+    "community_cap": 5,
+    "survey_promoter": 15,
+    "survey_passive": 8,
+    "usage_up": 10,
+    "usage_flat": 5,
+    "csm_positive": 5,
+    "open_ticket_penalty_each": -2,
+    "open_ticket_penalty_cap": -10
+  },
+  "tiers": {
+    "invite_now": 70,
+    "nurture": 30
+  }
+}

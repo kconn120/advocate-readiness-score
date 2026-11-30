@@ -1,0 +1,19 @@
+account_id,account_name,segment,tier,score,suggested_ask,hold_reasons,breakdown
+C101,Northwind Health Partners,enterprise,Invite now,91,Review (they just told you they're happy),,health +37 | webinars +15 | events +5 | community +4 | survey +15 | usage +10 | csm +5 | tickets +0
+C115,Open Fields Foundation,mid-market,Invite now,89,Review (they just told you they're happy),,health +36 | webinars +15 | events +5 | community +5 | survey +15 | usage +10 | csm +5 | tickets -2
+C118,Tidewater SaaS,mid-market,Invite now,86,Review (they just told you they're happy),,health +36 | webinars +10 | events +5 | community +5 | survey +15 | usage +10 | csm +5 | tickets +0
+C112,Granite Bank,enterprise,Invite now,81,Speaker or panel slot (they already show up),,health +34 | webinars +15 | events +10 | community +1 | survey +8 | usage +10 | csm +5 | tickets -2
+C113,Riverbend Credit Union,small,Invite now,75,Review (they just told you they're happy),,health +32 | webinars +10 | events +0 | community +3 | survey +15 | usage +10 | csm +5 | tickets +0
+C108,Redstone Manufacturing,enterprise,Nurture,69,Review (they just told you they're happy),,health +31 | webinars +10 | events +0 | community +0 | survey +15 | usage +10 | csm +5 | tickets -2
+C120,Bluebird Delivery,small,Nurture,65,Review (they just told you they're happy),,health +30 | webinars +0 | events +5 | community +0 | survey +15 | usage +10 | csm +5 | tickets +0
+C109,Willow Youth Alliance,small,Nurture,58,Case study interview,,health +36 | webinars +5 | events +0 | community +2 | survey +0 | usage +10 | csm +5 | tickets +0
+C117,Summit Academies,enterprise,Nurture,53,Reference call or product feedback group,,health +34 | webinars +5 | events +5 | community +0 | survey +8 | usage +5 | csm +0 | tickets -4
+C102,Cobalt Freight,mid-market,Nurture,48,Reference call or product feedback group,,health +32 | webinars +5 | events +0 | community +0 | survey +8 | usage +5 | csm +0 | tickets -2
+C119,Lakeside Medical Group,enterprise,Nurture,41,Reference call or product feedback group,,health +28 | webinars +5 | events +0 | community +1 | survey +8 | usage +5 | csm +0 | tickets -6
+C111,Cedar Point Logistics,small,Nurture,38,Warm up first: invite to a webinar or the community,,health +33 | webinars +0 | events +0 | community +0 | survey +0 | usage +5 | csm +0 | tickets +0
+C106,Fernhill Software,small,Nurture,35,Reference call or product feedback group,,health +28 | webinars +0 | events +5 | community +1 | survey +0 | usage +5 | csm +0 | tickets -4
+C114,Pinecrest Health Tech,mid-market,Nurture,34,Warm up first: invite to a webinar or the community,,health +29 | webinars +0 | events +0 | community +0 | survey +0 | usage +5 | csm +0 | tickets +0
+C107,Atlas Insurance Group,enterprise,Nurture,33,Reference call or product feedback group,,health +23 | webinars +5 | events +0 | community +0 | survey +8 | usage +5 | csm +0 | tickets -8
+C104,Brightwell Clinics,mid-market,Hold,20,,1 open high-priority ticket(s),health +26 | webinars +0 | events +0 | community +0 | survey +0 | usage +0 | csm +0 | tickets -6
+C110,Meridian Retail,enterprise,Hold,8,,health 45 is below 50; 2 open high-priority ticket(s); CSM sentiment is negative,health +18 | webinars +0 | events +0 | community +0 | survey +0 | usage +0 | csm +0 | tickets -10
+C116,Ironbridge Components,mid-market,Hold,5,,health 38 is below 50; 1 open high-priority ticket(s); CSM sentiment is negative,health +15 | webinars +0 | events +0 | community +0 | survey +0 | usage +0 | csm +0 | tickets -10

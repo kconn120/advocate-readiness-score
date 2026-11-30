@@ -1,0 +1,21 @@
+account_id,account_name,segment,health_score,usage_trend,open_tickets_high,open_tickets_total,webinars_90d,events_90d,community_posts_90d,survey_score,csm_sentiment,days_to_renewal,advocate_status
+C101,Northwind Health Partners,enterprise,92,up,0,0,3,1,4,10,positive,240,none
+C102,Cobalt Freight,mid-market,81,flat,0,1,1,0,0,8,neutral,310,none
+C103,Lumen Credit Union,mid-market,88,up,0,0,2,2,6,9,positive,45,active
+C104,Brightwell Clinics,mid-market,64,down,1,3,0,0,0,6,neutral,120,none
+C105,Harbor Lane Food Collective,small,95,up,0,0,4,1,9,10,positive,200,active
+C106,Fernhill Software,small,71,flat,0,2,0,1,1,,neutral,330,none
+C107,Atlas Insurance Group,enterprise,58,flat,0,4,1,0,0,7,neutral,90,none
+C108,Redstone Manufacturing,enterprise,77,up,0,1,2,0,0,9,positive,150,none
+C109,Willow Youth Alliance,small,90,up,0,0,1,0,2,,positive,280,none
+C110,Meridian Retail,enterprise,45,down,2,6,0,0,0,4,negative,60,none
+C111,Cedar Point Logistics,small,83,flat,0,0,0,0,0,,neutral,190,none
+C112,Granite Bank,enterprise,86,up,0,1,3,2,1,8,positive,365,none
+C113,Riverbend Credit Union,small,79,up,0,0,2,0,3,9,positive,15,none
+C114,Pinecrest Health Tech,mid-market,73,flat,0,0,0,0,0,,neutral,270,none
+C115,Open Fields Foundation,mid-market,91,up,0,1,5,1,7,10,positive,300,none
+C116,Ironbridge Components,mid-market,38,down,1,5,0,0,0,3,negative,30,none
+C117,Summit Academies,enterprise,84,flat,0,2,1,1,0,8,neutral,210,none
+C118,Tidewater SaaS,mid-market,89,up,0,0,2,1,5,9,positive,175,none
+C119,Lakeside Medical Group,enterprise,69,flat,0,3,1,0,1,7,neutral,140,none
+C120,Bluebird Delivery,small,76,up,0,0,0,1,0,10,positive,220,none
