@@ -1,12 +1,10 @@
 # Advocate Readiness Score
 
-A simple, transparent model that decides which customers are ready for an advocacy invitation, using data your customer success team already has.
+Should you invite a customer to speak, spend more time getting to know them, or hold off? This example uses account health, engagement and open issues to help a customer marketer make that decision.
 
-Think of it like a traffic light for advocacy asks:
-
-- 🟢 **Invite now**: healthy, engaged, and recently happy. Ask them this week.
-- 🟡 **Nurture**: in good standing but not engaged enough yet. Warm them up first.
-- 🔴 **Hold**: something is wrong (low health, a serious open ticket, an unhappy CSM). Don't ask.
+- **Invite now** — The account is healthy and the customer is engaged.
+- **Nurture** — Build the relationship before asking.
+- **Hold** — Check with the account team about unresolved concerns.
 
 > All accounts in this repo are invented.
 
